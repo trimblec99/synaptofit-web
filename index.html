@@ -143,6 +143,19 @@ h2{font-size:29px;margin:0 0 14px;letter-spacing:-.01em}
 .beta-card li:last-child{margin-bottom:0}
 .beta-card .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
 .beta-card .note{color:var(--muted);font-size:13.2px;margin:14px 0 0;line-height:1.55}
+.beta-card .need{margin:0 0 14px;color:#cfcfcf;font-size:14.5px}
+.beta-card .need p{margin:0 0 6px}
+.beta-card .need ul{margin:0;padding-left:20px}
+.beta-card .need li{margin-bottom:4px}
+.beta-card .warn{border-left:3px solid var(--gold);background:rgba(212,175,55,.08);padding:10px 14px;
+  border-radius:0 8px 8px 0;color:#e6e6e6;font-size:14.5px;margin:0 0 16px;line-height:1.55}
+.help{margin:18px 0 0;background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:16px 22px}
+.help summary{cursor:pointer;font-weight:600;color:var(--ink)}
+.help dl{margin:14px 0 4px}
+.help dt{color:var(--ink);font-weight:600;font-size:14.8px;margin:12px 0 4px}
+.help dd{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
+.countries-intro{color:var(--muted);font-size:14.5px;margin:12px 0 10px}
+.countries{columns:4 160px;column-gap:24px;margin:0;padding-left:18px;color:#cfcfcf;font-size:14px;line-height:1.7}
 .beta-help{color:var(--muted);font-size:14.5px;margin:22px 0 0}
 
 /* legal cards */
@@ -317,21 +330,57 @@ footer a:hover{color:var(--gold)}
 
       <div class="beta-card">
         <h3>Android</h3>
-        <p class="where">Through Google Play · UK only for now</p>
+        <p class="where">Through Google Play · <strong>144 countries</strong>, including the UK · not yet the EU, EEA, Switzerland or USA</p>
+        <div class="need">
+          <p><strong>You'll need:</strong></p>
+          <ul>
+            <li>An Android phone running <strong>Android 8.0 or newer</strong>.</li>
+            <li>A <strong>Google account signed in to the Play Store</strong> on that phone.</li>
+            <li>Your Google Play country set to <strong>one of the countries listed below</strong> (the UK, Canada, Australia, New Zealand, India, South Africa and 138 more).</li>
+          </ul>
+        </div>
+        <p class="warn"><strong>Use the same Google account for every step.</strong> The account you join the group with <strong>must be the same one</strong> that's signed in to Google Play on your phone. If they're different, Google Play won't let you install the app.</p>
         <ol>
-          <li>Join the beta group, using the Google account you use on Google Play.</li>
-          <li>Open the test link and tap <strong>Become a tester</strong>.</li>
-          <li>Install SynaptoFit from Google Play and create your account.</li>
+          <li><strong>Check your Play Store account.</strong> On your phone, open the Play Store and tap your profile picture (top right). The email shown there is the account to use.</li>
+          <li><strong>Join the beta group</strong> with that account: tap the button below, then <strong>Join group</strong>. You don't need to post anything, and other members can't see your email address.</li>
+          <li><strong>Open the test link</strong> with the same account and tap <strong>Become a tester</strong>.</li>
+          <li>On that page, tap <strong>download it on Google Play</strong> (or search for SynaptoFit in the Play Store) and install it.</li>
+          <li>Open SynaptoFit and create your account.</li>
         </ol>
         <div class="btns">
           <a class="btn btn-primary" href="https://groups.google.com/g/synaptofit-beta" target="_blank" rel="noopener">1. Join the beta group</a>
           <a class="btn btn-ghost" href="https://play.google.com/apps/testing/com.synaptofit.app" target="_blank" rel="noopener">2. Open the test link</a>
         </div>
-        <p class="note">If the test link says you can't join yet, wait a few minutes after joining the group and try again — Google can take a little while to catch up.</p>
+        <p class="note">If the test link says you can't join yet, wait a few minutes after joining the group and try again — Google can take a little while to catch up. On a computer? Steps 2 and 3 work in a browser too, as long as you're signed in with the same Google account; then install on your phone.</p>
       </div>
 
     </div>
-    <p class="beta-help">Feedback? In the app, go to <strong>Profile → Contact support</strong>.Stuck, or have a question? <a href="mailto:support@synaptofit.com?subject=SynaptoFit%20beta">Email us</a>.</p>
+
+    <details class="help">
+      <summary>Android: something not working?</summary>
+      <dl>
+        <dt>"Item not found", or the app doesn't show in Google Play</dt>
+        <dd>Almost always the wrong Google account. Check that the account in the Play Store (profile picture, top right) is the same one you joined the group with. If you have more than one account on your phone, tap your profile picture in the Play Store and switch to the right one, then open the test link again.</dd>
+        <dt>"You can't join yet" or "not eligible"</dt>
+        <dd>Wait a few minutes after joining the group, then reload the test link.</dd>
+        <dt>"This item isn't available in your country"</dt>
+        <dd>The Android beta isn't available in your Google Play country yet (see the list below; the EU, EEA, Switzerland and the USA aren't included for now). Google goes by your Google Play country, not where you are: Play Store → profile picture → Settings → General → Account and device preferences → Country and profiles. On iPhone, use TestFlight instead.</dd>
+        <dt>"Your device isn't compatible with this version"</dt>
+        <dd>SynaptoFit needs Android 8.0 or newer.</dd>
+        <dt>Updates</dt>
+        <dd>New beta builds arrive through the Play Store like any other app update.</dd>
+        <dt>Leaving the beta</dt>
+        <dd>Open the test link and tap <strong>Leave the program</strong>, then uninstall the app. This doesn't delete your SynaptoFit account: to do that, see <a href="/legal/delete-account.html">Delete your account</a>.</dd>
+      </dl>
+    </details>
+
+    <details class="help">
+      <summary>Android: countries where the beta is available (144)</summary>
+      <p class="countries-intro">Not yet available in the EU, the EEA, Switzerland or the USA. iPhone testers join through TestFlight instead.</p>
+      <ul class="countries"><li>Algeria</li><li>Angola</li><li>Antigua &amp; Barbuda</li><li>Argentina</li><li>Armenia</li><li>Aruba</li><li>Australia</li><li>Azerbaijan</li><li>Bahamas</li><li>Bahrain</li><li>Bangladesh</li><li>Belarus</li><li>Belize</li><li>Benin</li><li>Bermuda</li><li>Bolivia</li><li>Bosnia &amp; Herzegovina</li><li>Botswana</li><li>Brazil</li><li>British Virgin Islands</li><li>Burkina Faso</li><li>Cambodia</li><li>Cameroon</li><li>Canada</li><li>Cape Verde</li><li>Cayman Islands</li><li>Chad</li><li>Chile</li><li>China</li><li>Colombia</li><li>Comoros</li><li>Congo - Brazzaville</li><li>Congo - Kinshasa</li><li>Costa Rica</li><li>Cuba</li><li>Côte d’Ivoire</li><li>Djibouti</li><li>Dominica</li><li>Dominican Republic</li><li>Ecuador</li><li>Egypt</li><li>El Salvador</li><li>Eritrea</li><li>Ethiopia</li><li>Fiji</li><li>Gabon</li><li>Gambia</li><li>Georgia</li><li>Ghana</li><li>Gibraltar</li><li>Grenada</li><li>Guatemala</li><li>Guinea</li><li>Guinea-Bissau</li><li>Haiti</li><li>Honduras</li><li>Hong Kong</li><li>India</li><li>Indonesia</li><li>Iran</li><li>Iraq</li><li>Israel</li><li>Jamaica</li><li>Japan</li><li>Jordan</li><li>Kazakhstan</li><li>Kenya</li><li>Kuwait</li><li>Kyrgyzstan</li><li>Laos</li><li>Lebanon</li><li>Liberia</li><li>Libya</li><li>Macao</li><li>Malaysia</li><li>Maldives</li><li>Mali</li><li>Mauritius</li><li>Mexico</li><li>Micronesia</li><li>Moldova</li><li>Monaco</li><li>Mongolia</li><li>Morocco</li><li>Mozambique</li><li>Myanmar (Burma)</li><li>Namibia</li><li>Nepal</li><li>New Zealand</li><li>Nicaragua</li><li>Niger</li><li>Nigeria</li><li>North Macedonia</li><li>Oman</li><li>Pakistan</li><li>Panama</li><li>Papua New Guinea</li><li>Paraguay</li><li>Peru</li><li>Philippines</li><li>Qatar</li><li>Russia</li><li>Rwanda</li><li>Samoa</li><li>San Marino</li><li>Saudi Arabia</li><li>Senegal</li><li>Serbia</li><li>Seychelles</li><li>Sierra Leone</li><li>Singapore</li><li>Solomon Islands</li><li>Somalia</li><li>South Africa</li><li>South Korea</li><li>Sri Lanka</li><li>St Kitts &amp; Nevis</li><li>St Lucia</li><li>Sudan</li><li>Suriname</li><li>Taiwan</li><li>Tajikistan</li><li>Tanzania</li><li>Thailand</li><li>Togo</li><li>Tonga</li><li>Trinidad &amp; Tobago</li><li>Tunisia</li><li>Turkmenistan</li><li>Turks &amp; Caicos Islands</li><li>Türkiye</li><li>Uganda</li><li>Ukraine</li><li>United Arab Emirates</li><li>United Kingdom</li><li>Uruguay</li><li>Uzbekistan</li><li>Vanuatu</li><li>Vatican City</li><li>Venezuela</li><li>Vietnam</li><li>Yemen</li><li>Zambia</li><li>Zimbabwe</li></ul>
+    </details>
+
+    <p class="beta-help">Feedback? In the app, go to <strong>Profile → Contact support</strong>. Stuck, or have a question? <a href="mailto:support@synaptofit.com?subject=SynaptoFit%20beta">Email us</a>.</p>
   </div>
 </section>
 
