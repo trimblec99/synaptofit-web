@@ -5,8 +5,8 @@ Re-run after editing CONTENT below; re-upload the changed files."""
 
 import re, html, os
 
-VERSION = "2.3"
-UPDATED = "7 December 2026"  # set to the real publication day before running
+VERSION = "2.4"
+UPDATED = "15 December 2026"  # set to the real publication day before running
 
 # Path the pages are served under. "" = site root, "/legal" = synaptofit.com/legal/...
 BASE = "/legal"
@@ -219,7 +219,8 @@ PRIVACY = [
        'Nutrition: foods logged, meals, macro totals; meal presets and custom meal sections',
        'Body: weight entries, body measurements, body-composition metrics (e.g. body fat %), water intake',
        'Progress photos, if you choose to take or upload them',
-       'Targets you set, logging streaks, and preferences (units, theme, tracked measurements)',
+       'Targets you set, logging streaks, and preferences (units, theme, tracked measurements, and reminder settings: which reminders are on, their times and days, and quiet hours)',
+       '**Reminders:** if you switch them on in **Profile → Reminders**, your phone\'s own notification system schedules them on the phone. There is no push service and nothing is sent to Apple, Google or anyone else to deliver them. The wording on your lock screen never shows your figures. You can turn any reminder off there, or stop all of them in your phone\'s settings',
        'A record of each safety warning the app shows you and whether you tapped "I understand" (the target, the warning, the app version and the time)',
        'Workout history you choose to import from another app (for example Strong, Hevy, FitNotes or Fitbod) or a spreadsheet. The file is read on your phone. Only the workouts in it are saved to your account, labelled with the app they came from so the import can be undone; the file itself is never uploaded']),
 ('h3','3.4 Data from your other apps through Health Connect (Android) or Apple Health (iPhone), only if you connect it'),
