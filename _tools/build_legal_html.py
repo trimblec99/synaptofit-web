@@ -6,7 +6,7 @@ Re-run after editing CONTENT below; re-upload the changed files."""
 import re, html, os
 
 VERSION = "2.4"
-UPDATED = "15 December 2026"  # set to the real publication day before running
+UPDATED = "17 December 2026"  # set to the real publication day before running
 
 # Path the pages are served under. "" = site root, "/legal" = synaptofit.com/legal/...
 BASE = "/legal"
