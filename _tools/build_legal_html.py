@@ -5,8 +5,8 @@ Re-run after editing CONTENT below; re-upload the changed files."""
 
 import re, html, os
 
-VERSION = "2.4"
-UPDATED = "17 December 2026"  # set to the real publication day before running
+VERSION = "2.5"
+UPDATED = "23 December 2026"  # set to the real publication day before running
 
 # Path the pages are served under. "" = site root, "/legal" = synaptofit.com/legal/...
 BASE = "/legal"
@@ -220,7 +220,8 @@ PRIVACY = [
        'Body: weight entries, body measurements, body-composition metrics (e.g. body fat %), water intake',
        'Progress photos, if you choose to take or upload them',
        'Targets you set, logging streaks, and preferences (units, theme, tracked measurements, and reminder settings: which reminders are on, their times and days, and quiet hours)',
-       '**Reminders:** if you switch them on in **Profile → Reminders**, your phone\'s own notification system schedules them on the phone. There is no push service and nothing is sent to Apple, Google or anyone else to deliver them. The wording on your lock screen never shows your figures. You can turn any reminder off there, or stop all of them in your phone\'s settings',
+       '**Reminders and notifications:** some, such as the weekly report, are on to start with if you allow notifications, and you choose the rest in **Profile → Reminders**. Your phone\'s own notification system schedules them on the phone. There is no push service and nothing is sent to Apple, Google or anyone else to deliver them. The wording on your lock screen never shows your figures. You can turn any reminder off there, or stop all of them in your phone\'s settings',
+       '**Weekly report and sharing:** your weekly report is worked out on your phone from what you have logged. If you make a picture of your week to share, you choose what goes on it, and your weight and food are left off unless you switch them on. You can add a photo: one of your progress photos, a new one, or one from your gallery. Your phone finds where the person is in the photo so it can position it and darken the background. This happens entirely on your phone, does not identify who you are, and the result is not kept. Adding a photo here does not upload it to our server',
        'A record of each safety warning the app shows you and whether you tapped "I understand" (the target, the warning, the app version and the time)',
        'Workout history you choose to import from another app (for example Strong, Hevy, FitNotes or Fitbod) or a spreadsheet. The file is read on your phone. Only the workouts in it are saved to your account, labelled with the app they came from so the import can be undone; the file itself is never uploaded']),
 ('h3','3.4 Data from your other apps through Health Connect (Android) or Apple Health (iPhone), only if you connect it'),
@@ -241,7 +242,7 @@ PRIVACY = [
 ('ul',['Authentication tokens to keep you signed in; server logs, used only for security and troubleshooting: an activity log of what happened and when (for example "logged a workout", with your first name but never the values you logged) and the server\'s system logs, which include IP addresses (for example blocked attempts to break in); an error log, with technical details of anything that went wrong, which can occasionally include personal data',
        'Consent records: what you agreed to or withdrew, which version of our documents it was for, and when',
        'If you contact support in the app: your message, the app version, your phone model and its operating system version']),
-('p','We do **not** collect your precise location, contacts, advertising identifiers, or any data from other apps unless you choose to import it (section 3.3) or connect Health Connect or Apple Health (section 3.4). The app requests camera and photo-library permission only for the barcode scanner and progress photos (adding them, and saving them to a SynaptoFit album if you choose), and the accelerometer is used only to animate the on-screen water jug — motion data never leaves your device.'),
+('p','We do **not** collect your precise location, contacts, advertising identifiers, or any data from other apps unless you choose to import it (section 3.3) or connect Health Connect or Apple Health (section 3.4). The app requests camera and photo-library permission only for the barcode scanner, progress photos (adding them, and saving them to a SynaptoFit album if you choose) and the picture of your week (adding a photo to it, and saving it to your photos), and the accelerometer is used only to animate the on-screen water jug — motion data never leaves your device.'),
 ('h2','4. Special category (health) data and your explicit consent'),
 ('p','Most data listed in 3.2, 3.3 and 3.4 is "data concerning health" under Article 9 GDPR. We process it on the basis of your **explicit consent** (Article 9(2)(a)), which we ask for in a dedicated, separate step when you create your account, before any health questions — not buried in the Terms of Service.'),
 ('p','You may withdraw consent at any time in the app or by emailing privacy@synaptofit.com. Because the entire service consists of recording and analysing this data, withdrawing consent means we can no longer provide the service; you may first export a copy of your data and then delete your account. When you withdraw consent in the app, we first offer you a copy of your data to export. When you confirm, your account and all its data are deleted from our server straight away, in the same way as deleting your account, and the copy on your phone is removed. Copies in our encrypted backups are deleted 30 days after each backup was made (section 9). If you withdraw by email, we delete your account in the same way and reply to confirm.'),
@@ -249,6 +250,7 @@ PRIVACY = [
 ('table',[['Purpose','Data used','Lawful basis'],
  ['Creating and operating your account; syncing and restoring your logged data','Account data; all logged data','Contract (Art. 6(1)(b)); explicit consent for health data (Art. 9(2)(a))'],
  ['Showing your own trends, targets, streaks and dashboards','Logged data (processed largely on your device)','Contract; explicit consent for health data'],
+ ['Making your weekly report, and a picture of it if you choose to share one','Your logged data and any photo you add, processed on your phone','Contract; explicit consent for health data'],
  ['Suggesting a starting target, and safety warnings when a target looks risky (e.g. calorie floors, unsafe weight-loss rates), personalised via an estimate of your energy needs','Profile data, your latest weight, body fat % and waist (weight and body fat % may come from Health Connect or Apple Health), and the target you set','Explicit consent (Art. 9(2)(a))'],
  ['Keeping a record of each safety warning shown to you and whether you acknowledged it','The target, the warning, the app version and the time','Explicit consent (Art. 9(2)(a))'],
  ['Bringing in weigh-ins, body composition, steps and workouts from your other apps through Health Connect or Apple Health, and showing your heart rate during workouts and your sleep, if you connect it','The data in section 3.4','Explicit consent (Art. 9(2)(a)), given when you connect and allow each type; withdraw it by disconnecting'],
@@ -261,7 +263,8 @@ PRIVACY = [
 ('h2','6. Where your data lives'),
 ('ul',['**On your device:** the app is offline-first. Your logs are stored in a local database on your phone and most screens are computed entirely on-device.',
        '**On our server:** a copy of your account and logged data (including progress photos) syncs to a server located in the **United Kingdom**, so your data survives a lost or new phone. The server is accessible only over encrypted HTTPS connections and only to the operator. The database and progress photos are stored on an encrypted disk.',
-       '**When you export:** the export file is made on your phone and saved only where you choose. A progress photo you save to your photos goes into a **SynaptoFit** album in your photo library (and is then backed up if your phone backs up your photos). We do not keep a copy of either or send it anywhere else.']),
+       '**When you export:** the export file is made on your phone and saved only where you choose. A progress photo you save to your photos goes into a **SynaptoFit** album in your photo library (and is then backed up if your phone backs up your photos). We do not keep a copy of either or send it anywhere else.',
+       '**When you share your week:** the picture goes only where you send it, and that app\'s own privacy policy then applies. We do not receive a copy. Temporary copies may stay in the app\'s storage on your phone until they are cleared.']),
 ('h2','7. Who else sees your data (recipients and processors)'),
 ('p','We never sell or rent personal data. The limited third parties involved in running SynaptoFit are:'),
 ('table',[['Service','What they receive','Role / location'],
