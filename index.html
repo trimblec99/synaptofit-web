@@ -156,6 +156,7 @@ h2{font-size:29px;margin:0 0 14px;letter-spacing:-.01em}
 .help dd{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
 .countries-intro{color:var(--muted);font-size:14.5px;margin:12px 0 10px}
 .countries{columns:4 160px;column-gap:24px;margin:0;padding-left:18px;color:#cfcfcf;font-size:14px;line-height:1.7}
+.faq-a{margin:12px 0 2px;color:#cfcfcf;font-size:15px;max-width:75ch}
 .beta-help{color:var(--muted);font-size:14.5px;margin:22px 0 0}
 
 /* legal cards */
@@ -190,6 +191,7 @@ footer a:hover{color:var(--gold)}
       <a href="#features">Features</a>
       <a href="#offline" class="hide-sm">Offline</a>
       <a href="#beta">Beta</a>
+      <a href="#faq" class="hide-sm">FAQ</a>
       <a href="/legal/">Legal</a>
     </nav>
   </div>
@@ -212,7 +214,7 @@ footer a:hover{color:var(--gold)}
   <div class="wrap pillar">
     <div>
       <h2>Built offline-first, not offline-tolerant</h2>
-      <p class="section-intro" style="margin-bottom:0">Most tracking apps are a website in a wrapper — lose signal and you lose the app. SynaptoFit stores everything in a database on your phone and treats the server as a backup, not a dependency.</p>
+      <p class="section-intro" style="margin-bottom:0">Lose signal, keep training. SynaptoFit stores everything in a database on your phone and treats the server as a backup, not a dependency.</p>
       <ul>
         <li>What you log is saved on your phone first</li>
         <li>Your graphs and totals are calculated on the device</li>
@@ -259,7 +261,7 @@ footer a:hover{color:var(--gold)}
       <div class="card">
         <svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>
         <h3>Import &amp; export</h3>
-        <p>Coming from Strong, Hevy, FitNotes or Fitbod? Bring your workouts with you, or use any spreadsheet. Exercises are matched to the library, you check the ones it isn't sure about, and any import can be undone in one tap. Export a copy of your data, with progress photos if you want them, whenever you're online: free, because it's your data.</p>
+        <p>Coming from Strong, <a href="/switch-from-hevy.html">Hevy</a>, FitNotes or Fitbod? Bring your workouts with you, or use any spreadsheet. Exercises are matched to the library, you check the ones it isn't sure about, and any import can be undone in one tap. Export a copy of your data, with progress photos if you want them, whenever you're online: free, because it's your data.</p>
       </div>
 
       <div class="card">
@@ -292,6 +294,21 @@ footer a:hover{color:var(--gold)}
         <p>Set a target that's genuinely risky and the app says so — with the research behind it. It warns, it never blocks. Your body, your call.</p>
       </div>
 
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <h2>Why SynaptoFit?</h2>
+    <p class="section-intro">Six questions to ask any fitness app before you trust it with your training. Here are our answers.</p>
+    <div class="grid">
+      <div class="card"><h3>Are food and workouts in one app?</h3><p>Yes, with body weight, measurements and water too.</p></div>
+      <div class="card"><h3>Is the barcode scanner free?</h3><p>Yes. Scanning your food is part of the free core.</p></div>
+      <div class="card"><h3>Can I see all my history for free?</h3><p>Yes. Every workout you've logged, however old.</p></div>
+      <div class="card"><h3>Can I log without signal?</h3><p>Yes. It saves on your phone first and syncs later.</p></div>
+      <div class="card"><h3>Can I take my data with me?</h3><p>Yes. Export it for free, whenever you're online.</p></div>
+      <div class="card"><h3>Will I see ads?</h3><p>No. No ads, no tracking, and your data is never sold.</p></div>
     </div>
   </div>
 </section>
@@ -384,6 +401,48 @@ footer a:hover{color:var(--gold)}
   </div>
 </section>
 
+<section id="faq">
+  <div class="wrap">
+    <h2>Frequently asked questions</h2>
+    <details class="help">
+      <summary>Is SynaptoFit free?</summary>
+      <p class="faq-a">Yes. Logging your workouts, food, body and water is free, and so are your full history and exporting your data. Optional paid extras may come later, but the core stays free.</p>
+    </details>
+    <details class="help">
+      <summary>Which phones does it work on?</summary>
+      <p class="faq-a">iPhone, and Android 8.0 or newer. It's in beta on both: <a href="#beta">see how to join</a>.</p>
+    </details>
+    <details class="help">
+      <summary>Does it work without the internet?</summary>
+      <p class="faq-a">Yes, for logging and looking back at your history. You need the internet to create an account, sync, search for foods, look up barcodes and export your data.</p>
+    </details>
+    <details class="help">
+      <summary>Can I bring my workouts from another app?</summary>
+      <p class="faq-a">Yes. Files from Hevy, Strong, FitNotes and Fitbod are recognised, and you can use a spreadsheet for anything else. Food diaries can't be imported yet. <a href="/switch-from-hevy.html">How to switch from Hevy</a>.</p>
+    </details>
+    <details class="help">
+      <summary>Does it work with Apple Health and Health Connect?</summary>
+      <p class="faq-a">Yes, if you choose to connect them. SynaptoFit only reads from them and never changes anything there.</p>
+    </details>
+    <details class="help">
+      <summary>Can I use pounds or stones?</summary>
+      <p class="faq-a">Yes. Body weight can be in kg, lb or stones, and the weights you lift in kg or lb.</p>
+    </details>
+    <details class="help">
+      <summary>Where is my data kept?</summary>
+      <p class="faq-a">On your phone, and on our own server in the UK so it can sync. Our encrypted backups are stored with Google and may be held outside the UK. The <a href="/legal/privacy.html">privacy policy</a> has the detail.</p>
+    </details>
+    <details class="help">
+      <summary>Can I delete my account?</summary>
+      <p class="faq-a">Yes, in the app under Profile. <a href="/legal/delete-account.html">What gets deleted, and when</a>.</p>
+    </details>
+    <details class="help">
+      <summary>Is it medical advice?</summary>
+      <p class="faq-a">No. SynaptoFit is a tracking tool, not a medical device. Speak to your GP if you're worried about your health.</p>
+    </details>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
     <h2>Legal</h2>
@@ -418,6 +477,11 @@ footer a:hover{color:var(--gold)}
         <a href="#features">Features</a>
         <a href="#offline">How it works</a>
         <a href="#beta">Join the beta</a>
+        <a href="#why">Why SynaptoFit</a>
+        <a href="#faq">FAQ</a>
+        <a href="/free-gym-and-food-tracker.html">Gym and food tracker</a>
+        <a href="/switch-from-hevy.html">Switching from Hevy</a>
+        <a href="/myfitnesspal-alternative.html">MyFitnessPal alternative</a>
       </div>
       <div class="foot-links">
         <p class="foot-h">Legal</p>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="same-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Switching from Hevy? Bring your workouts to SynaptoFit</title>
+<meta name="description" content="Looking for a Hevy alternative that tracks food too? Import your Hevy workouts into SynaptoFit for free: how to export them, what comes across and what doesn't.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://synaptofit.com/switch-from-hevy.html">
+<meta property="og:site_name" content="SynaptoFit">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Switching from Hevy? Bring your workouts to SynaptoFit">
+<meta property="og:description" content="Import your Hevy workouts for free. Workouts, nutrition, body measurements and water in one app.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://synaptofit.com/switch-from-hevy.html">
+<meta property="og:image" content="https://synaptofit.com/share-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SynaptoFit — the fitness tracker that works without signal">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="/logo-512.png">
+<style>
+:root{
+  --gold:#D4AF37; --gold-dim:#9c7f28;
+  --bg:#0A0A0A; --bg-2:#121212; --bg-3:#181818;
+  --ink:#f2f2f2; --muted:#9a9a9a; --line:#262626;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+a{color:var(--gold)}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(10,10,10,.88);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);
+  font-weight:700;font-size:19px;letter-spacing:.01em}
+.brand span{color:var(--gold)}
+.brand img{width:26px;height:26px;display:block}
+nav.top a{color:var(--muted);text-decoration:none;margin-left:26px;font-size:14.5px}
+nav.top a:hover{color:var(--ink)}
+@media(max-width:720px){nav.top a{margin-left:16px;font-size:13.5px}
+  nav.top a.hide-sm{display:none}}
+
+/* hero */
+.hero{padding:86px 0 70px;border-bottom:1px solid var(--line);
+  background:radial-gradient(900px 420px at 50% -10%,rgba(212,175,55,.10),transparent 70%)}
+.hero h1{font-size:46px;line-height:1.12;margin:0 0 18px;letter-spacing:-.02em;max-width:17ch}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{font-size:19px;color:#cfcfcf;max-width:60ch;margin:0 0 14px}
+.hero p.sub{color:var(--muted);max-width:58ch;margin:0 0 30px;font-size:15.5px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-block;padding:13px 24px;border-radius:8px;text-decoration:none;
+  font-weight:600;font-size:15.5px}
+.btn-primary{background:var(--gold);color:#0A0A0A}
+.btn-primary:hover{background:#e3c04a}
+.btn-ghost{border:1px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--gold)}
+.badge{display:inline-block;font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--gold);border:1px solid var(--gold-dim);border-radius:100px;padding:5px 13px;margin-bottom:22px}
+@media(max-width:720px){.hero{padding:56px 0 48px}.hero h1{font-size:33px}.hero p.lead{font-size:17px}}
+
+/* sections */
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+h2{font-size:29px;margin:0 0 14px;letter-spacing:-.01em}
+.section-intro{color:var(--muted);max-width:62ch;margin:0 0 40px;font-size:16.5px}
+@media(max-width:720px){section{padding:52px 0}h2{font-size:24px}}
+
+/* pillar */
+.pillar{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+@media(max-width:860px){.pillar{grid-template-columns:1fr;gap:30px}}
+.pillar ul{margin:18px 0 0;padding-left:20px;color:#cfcfcf}
+.pillar li{margin-bottom:11px}
+.panel{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:26px 28px}
+.panel h3{margin:0 0 14px;font-size:16px;color:var(--gold);letter-spacing:.04em;text-transform:uppercase}
+.kv{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.kv:last-child{border-bottom:0}
+.kv span:last-child{color:var(--muted);text-align:right}
+
+/* features */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}}
+.card{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:24px 24px 22px}
+.card:hover{border-color:#3a3217}
+.card .ic{width:34px;height:34px;color:var(--gold);margin-bottom:14px}
+.card h3{margin:0 0 8px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:14.8px;line-height:1.6}
+
+/* promise */
+.promise{background:var(--bg-2);border:1px solid var(--line);border-left:3px solid var(--gold);
+  border-radius:0 12px 12px 0;padding:30px 34px;max-width:70ch}
+.promise h2{font-size:23px;margin-bottom:12px}
+.promise p{color:#cfcfcf;margin:0 0 12px}
+.promise p:last-child{margin-bottom:0}
+
+/* beta: one card per platform */
+.beta-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:760px){.beta-grid{grid-template-columns:1fr}}
+.beta-card{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:26px 26px 24px;
+  display:flex;flex-direction:column}
+.beta-card h3{margin:0 0 4px;font-size:19px}
+.beta-card .where{color:var(--muted);font-size:13.5px;margin:0 0 16px}
+.beta-card ol{margin:0 0 20px;padding-left:20px;color:#cfcfcf;font-size:15px}
+.beta-card li{margin-bottom:10px}
+.beta-card li:last-child{margin-bottom:0}
+.beta-card .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+.beta-card .note{color:var(--muted);font-size:13.2px;margin:14px 0 0;line-height:1.55}
+.beta-card .need{margin:0 0 14px;color:#cfcfcf;font-size:14.5px}
+.beta-card .need p{margin:0 0 6px}
+.beta-card .need ul{margin:0;padding-left:20px}
+.beta-card .need li{margin-bottom:4px}
+.beta-card .warn{border-left:3px solid var(--gold);background:rgba(212,175,55,.08);padding:10px 14px;
+  border-radius:0 8px 8px 0;color:#e6e6e6;font-size:14.5px;margin:0 0 16px;line-height:1.55}
+.help{margin:18px 0 0;background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:16px 22px}
+.help summary{cursor:pointer;font-weight:600;color:var(--ink)}
+.help dl{margin:14px 0 4px}
+.help dt{color:var(--ink);font-weight:600;font-size:14.8px;margin:12px 0 4px}
+.help dd{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
+.countries-intro{color:var(--muted);font-size:14.5px;margin:12px 0 10px}
+.countries{columns:4 160px;column-gap:24px;margin:0;padding-left:18px;color:#cfcfcf;font-size:14px;line-height:1.7}
+.beta-help{color:var(--muted);font-size:14.5px;margin:22px 0 0}
+
+/* legal cards */
+.legal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:800px){.legal-grid{grid-template-columns:1fr}}
+.legal-card{display:block;background:var(--bg-2);border:1px solid var(--line);border-radius:12px;
+  padding:22px 24px;text-decoration:none;color:var(--ink)}
+.legal-card:hover{border-color:var(--gold)}
+.legal-card b{display:block;font-size:16.5px;margin-bottom:6px}
+.legal-card span{color:var(--muted);font-size:14.3px;line-height:1.55;display:block}
+
+/* footer */
+footer{padding:46px 0 60px;color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+footer a:hover{color:var(--gold)}
+.foot-grid{display:flex;justify-content:space-between;gap:34px;flex-wrap:wrap;margin-bottom:28px}
+.foot-grid .foot-h{color:var(--ink);font-size:14px;margin:0 0 10px;letter-spacing:.04em;text-transform:uppercase}
+.foot-grid p{margin:0 0 6px;line-height:1.6}
+.foot-links a{display:block;margin-bottom:7px;text-decoration:none}
+.fine{border-top:1px solid var(--line);padding-top:20px;font-size:13.2px;line-height:1.7}
+
+/* this page */
+.steps{margin:0;padding-left:22px;color:#cfcfcf;max-width:66ch}
+.steps li{margin-bottom:14px}
+.steps b{color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.two ul{margin:0;padding-left:20px;color:#cfcfcf}
+.two li{margin-bottom:9px}
+.small{color:var(--muted);font-size:14.5px;max-width:66ch;margin:22px 0 0}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/">
+      <img src="/logo-52.png" alt="" width="26" height="26">
+      <b>Synapto<span>Fit</span></b>
+    </a>
+    <nav class="top">
+      <a href="/#features">Features</a>
+      <a href="/#offline" class="hide-sm">Offline</a>
+      <a href="/#beta">Beta</a>
+      <a href="/#faq" class="hide-sm">FAQ</a>
+      <a href="/legal/">Legal</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <div class="badge">Switching from Hevy</div>
+    <h1>Switching from Hevy? Bring your workouts <em>with you</em>.</h1>
+    <p class="lead">Looking for a Hevy alternative that tracks your food too? SynaptoFit puts workouts, nutrition, body measurements and water in one app. Import is free.</p>
+    <p class="sub">SynaptoFit is in beta on iPhone and Android, for people aged 18 or older.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="/#beta">Join the beta</a>
+      <a class="btn btn-ghost" href="#how">How to switch</a>
+    </div>
+  </div>
+</div>
+
+<section id="how">
+  <div class="wrap">
+    <h2>How to import your Hevy workouts</h2>
+    <p class="section-intro">Nothing is changed in Hevy.</p>
+    <ol class="steps">
+      <li><b>Export from Hevy.</b> In Hevy, open Settings, then Export &amp; Import Data, and export your workouts. You'll get a CSV file.</li>
+      <li><b>Get the file onto your phone.</b> If Hevy doesn't offer to save it to your phone, email it to yourself, then download the attachment.</li>
+      <li><b>Open it in SynaptoFit.</b> Go to Profile, then Import / export, tap Import and choose the file.</li>
+      <li><b>Check the exercises.</b> We match them to our library. Anything we don't recognise, you can match yourself, add as your own exercise or leave out.</li>
+      <li><b>Import.</b> Changed your mind? Tap Undo to remove the workouts you imported from Hevy. Workouts you logged in SynaptoFit aren't touched.</li>
+    </ol>
+    <p class="small">Export steps checked in Hevy on Android on 26 December 2026, when the export was free. Menus can change, and may differ on iPhone.</p>
+  </div>
+</section>
+
+<section id="what">
+  <div class="wrap">
+    <h2>What comes across, and what doesn't</h2>
+    <p class="section-intro">Better to know before you switch than after.</p>
+    <div class="two">
+      <div class="panel">
+        <h3>Comes across</h3>
+        <ul>
+          <li>Workout names, dates and times</li>
+          <li>Exercises, sets and reps</li>
+          <li>Weights, in kg or lb</li>
+          <li>Warm-up, drop and failure sets</li>
+          <li>RPE</li>
+          <li>Distance and timed sets</li>
+          <li>Notes</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Doesn't come across</h3>
+        <ul>
+          <li>Superset links (the exercises do, just not linked)</li>
+          <li>How long each workout took</li>
+          <li>Routines</li>
+          <li>Photos and body measurements</li>
+        </ul>
+      </div>
+    </div>
+    <p class="small">Imported workouts can't be edited in SynaptoFit, but you can delete them.</p>
+  </div>
+</section>
+
+<section id="free">
+  <div class="wrap">
+    <div class="promise">
+      <h2>What's free in SynaptoFit</h2>
+      <p>The barcode scanner, your full workout history and exporting your data. No ads, no tracking, and your data is never sold.</p>
+      <p>You can log without signal too. You need the internet to create an account, sync, search for foods, look up barcodes and export.</p>
+      <p><a href="/#features">See everything it does</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-h">SynaptoFit</p>
+        <p>Offline-first fitness tracking.</p>
+        <p>Built in the UK.</p>
+      </div>
+      <div class="foot-links">
+        <p class="foot-h">Product</p>
+        <a href="/#features">Features</a>
+        <a href="/#offline">How it works</a>
+        <a href="/#beta">Join the beta</a>
+        <a href="/#why">Why SynaptoFit</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/free-gym-and-food-tracker.html">Gym and food tracker</a>
+        <a href="/switch-from-hevy.html">Switching from Hevy</a>
+        <a href="/myfitnesspal-alternative.html">MyFitnessPal alternative</a>
+      </div>
+      <div class="foot-links">
+        <p class="foot-h">Legal</p>
+        <a href="/legal/privacy.html">Privacy Policy</a>
+        <a href="/legal/terms.html">Terms of Service</a>
+        <a href="/legal/disclaimer.html">Health Disclaimer</a>
+        <a href="/legal/delete-account.html">Delete your account</a>
+      </div>
+      <div class="foot-links">
+        <p class="foot-h">Contact</p>
+        <a href="mailto:support@synaptofit.com">support@synaptofit.com</a>
+        <a href="mailto:privacy@synaptofit.com">privacy@synaptofit.com</a>
+      </div>
+    </div>
+    <div class="fine">
+      SynaptoFit is operated by Connor Trimble, a sole trader based in the United Kingdom.<br>
+      Address for service: 92 Exton Road, Chichester PO19 8BT, United Kingdom.<br>
+      &copy; 2026 SynaptoFit. Apple and App Store are trademarks of Apple Inc. Google Play is a trademark of Google LLC.
+      Hevy is a trademark of its owner. SynaptoFit isn't connected to or endorsed by Hevy.
+      Nutrition data from <a href="https://openfoodfacts.org">Open Food Facts</a>.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
