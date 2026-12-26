@@ -5,13 +5,13 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MyFitnessPal alternative with a free barcode scanner and gym log</title>
+<title>MyFitnessPal alternative with a full gym log | SynaptoFit</title>
 <meta name="description" content="Looking for a MyFitnessPal alternative? SynaptoFit tracks food and workouts in one app: free barcode scanner, targets in grams, free data export and no ads.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://synaptofit.com/myfitnesspal-alternative.html">
 <meta property="og:site_name" content="SynaptoFit">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="MyFitnessPal alternative with a free barcode scanner and gym log">
+<meta property="og:title" content="MyFitnessPal alternative with a full gym log">
 <meta property="og:description" content="Looking for a MyFitnessPal alternative? SynaptoFit tracks food and workouts in one app: free barcode scanner, targets in grams, free data export and no ads.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://synaptofit.com/myfitnesspal-alternative.html">
@@ -31,7 +31,7 @@
   --ink:#f2f2f2; --muted:#9a9a9a; --line:#262626;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{
   margin:0; background:var(--bg); color:var(--ink);
   font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
@@ -100,13 +100,13 @@ h2{font-size:29px;margin:0 0 14px;letter-spacing:-.01em}
 
 /* promise */
 .promise{background:var(--bg-2);border:1px solid var(--line);border-left:3px solid var(--gold);
-  border-radius:0 12px 12px 0;padding:30px 34px;max-width:70ch}
+  border-radius:0 12px 12px 0;padding:30px 34px}
 .promise h2{font-size:23px;margin-bottom:12px}
-.promise p{color:#cfcfcf;margin:0 0 12px}
+.promise p{color:#cfcfcf;margin:0 0 12px;max-width:75ch}
 .promise p:last-child{margin-bottom:0}
 
 /* beta: one card per platform */
-.beta-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.beta-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
 @media(max-width:760px){.beta-grid{grid-template-columns:1fr}}
 .beta-card{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:26px 26px 24px;
   display:flex;flex-direction:column}
@@ -160,6 +160,15 @@ footer a:hover{color:var(--gold)}
 .two ul{margin:0;padding-left:20px;color:#cfcfcf}
 .two li{margin-bottom:9px}
 .small{color:var(--muted);font-size:14.5px;max-width:66ch;margin:22px 0 0}
+/* app pictures */
+.hero-grid{display:grid;grid-template-columns:1fr 290px;gap:56px;align-items:center}
+.shot img{display:block;width:100%;height:auto;border-radius:26px;border:1px solid #333}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero-grid .shot{max-width:250px;margin:0 auto}}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.shots figure{margin:0}
+.shots figcaption{margin-top:12px;color:#cfcfcf;font-size:14.8px;text-align:center}
+@media(max-width:860px){.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+  .shots figure{flex:0 0 230px;scroll-snap-align:start}}
 </style>
 </head>
 <body>
@@ -174,15 +183,16 @@ footer a:hover{color:var(--gold)}
       <a href="/#features">Features</a>
       <a href="/#offline" class="hide-sm">Offline</a>
       <a href="/#beta">Beta</a>
-      <a href="/#faq" class="hide-sm">FAQ</a>
-      <a href="/legal/">Legal</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/legal/" class="hide-sm">Legal</a>
     </nav>
   </div>
 </header>
 
 <main>
 <div class="hero">
-  <div class="wrap">
+  <div class="wrap hero-grid">
+    <div>
     <div class="badge">Food and workouts together</div>
     <h1>A MyFitnessPal alternative with a <em>full gym log</em>.</h1>
     <p class="lead">Track what you eat and what you lift in one app. In SynaptoFit, the barcode scanner is free, and so is exporting your data.</p>
@@ -191,6 +201,8 @@ footer a:hover{color:var(--gold)}
       <a class="btn btn-primary" href="/#beta">Join the beta</a>
       <a class="btn btn-ghost" href="#food">What's free</a>
     </div>
+    </div>
+    <div class="shot"><img src="/shots/food.webp" alt="SynaptoFit's food diary: calories, protein, carbs and fat for the day, with breakfast below" width="640" height="1241"></div>
   </div>
 </div>
 
@@ -233,6 +245,7 @@ footer a:hover{color:var(--gold)}
       <h2>Will it stay free?</h2>
       <p>The core will: logging, your full history and exporting your data. Optional paid extras may come later. Your data is never sold.</p>
       <p><a href="/#why">Why SynaptoFit?</a></p>
+      <p style="margin-top:20px"><a class="btn btn-primary" href="/#beta">Join the beta</a></p>
     </div>
   </div>
 </section>
@@ -243,7 +256,7 @@ footer a:hover{color:var(--gold)}
     <div class="foot-grid">
       <div>
         <p class="foot-h">SynaptoFit</p>
-        <p>Offline-first fitness tracking.</p>
+        <p>Training and food, with or without signal.</p>
         <p>Built in the UK.</p>
       </div>
       <div class="foot-links">

@@ -5,13 +5,13 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="same-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SynaptoFit — the fitness tracker that works without signal</title>
-<meta name="description" content="Offline-first gym and fitness tracker: workouts, nutrition, body and water, with or without signal. Bring your history from Strong or Hevy. Free, no ads.">
+<title>SynaptoFit: gym and food tracker that works without signal</title>
+<meta name="description" content="Track workouts, food, body weight and water in one app, with or without signal. Free core, no ads. Bring your workouts from Hevy or Strong.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://synaptofit.com/">
 <meta property="og:site_name" content="SynaptoFit">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="SynaptoFit — the fitness tracker that works without signal">
+<meta property="og:title" content="SynaptoFit: gym and food tracker that works without signal">
 <meta property="og:description" content="Offline-first workout, nutrition and body tracking. Free core, no ads, no tracking.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://synaptofit.com/">
@@ -57,7 +57,7 @@
   --ink:#f2f2f2; --muted:#9a9a9a; --line:#262626;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{
   margin:0; background:var(--bg); color:var(--ink);
   font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
@@ -82,7 +82,7 @@ nav.top a:hover{color:var(--ink)}
 /* hero */
 .hero{padding:86px 0 70px;border-bottom:1px solid var(--line);
   background:radial-gradient(900px 420px at 50% -10%,rgba(212,175,55,.10),transparent 70%)}
-.hero h1{font-size:46px;line-height:1.12;margin:0 0 18px;letter-spacing:-.02em;max-width:17ch}
+.hero h1{font-size:46px;line-height:1.12;margin:0 0 18px;letter-spacing:-.02em;max-width:19ch}
 .hero h1 em{font-style:normal;color:var(--gold)}
 .hero p.lead{font-size:19px;color:#cfcfcf;max-width:60ch;margin:0 0 14px}
 .hero p.sub{color:var(--muted);max-width:58ch;margin:0 0 30px;font-size:15.5px}
@@ -126,13 +126,13 @@ h2{font-size:29px;margin:0 0 14px;letter-spacing:-.01em}
 
 /* promise */
 .promise{background:var(--bg-2);border:1px solid var(--line);border-left:3px solid var(--gold);
-  border-radius:0 12px 12px 0;padding:30px 34px;max-width:70ch}
+  border-radius:0 12px 12px 0;padding:30px 34px}
 .promise h2{font-size:23px;margin-bottom:12px}
-.promise p{color:#cfcfcf;margin:0 0 12px}
+.promise p{color:#cfcfcf;margin:0 0 12px;max-width:75ch}
 .promise p:last-child{margin-bottom:0}
 
 /* beta: one card per platform */
-.beta-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.beta-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
 @media(max-width:760px){.beta-grid{grid-template-columns:1fr}}
 .beta-card{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:26px 26px 24px;
   display:flex;flex-direction:column}
@@ -177,6 +177,15 @@ footer a:hover{color:var(--gold)}
 .foot-grid p{margin:0 0 6px;line-height:1.6}
 .foot-links a{display:block;margin-bottom:7px;text-decoration:none}
 .fine{border-top:1px solid var(--line);padding-top:20px;font-size:13.2px;line-height:1.7}
+/* app pictures */
+.hero-grid{display:grid;grid-template-columns:1fr 290px;gap:56px;align-items:center}
+.shot img{display:block;width:100%;height:auto;border-radius:26px;border:1px solid #333}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero-grid .shot{max-width:250px;margin:0 auto}}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.shots figure{margin:0}
+.shots figcaption{margin-top:12px;color:#cfcfcf;font-size:14.8px;text-align:center}
+@media(max-width:860px){.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+  .shots figure{flex:0 0 230px;scroll-snap-align:start}}
 </style>
 </head>
 <body>
@@ -191,59 +200,66 @@ footer a:hover{color:var(--gold)}
       <a href="#features">Features</a>
       <a href="#offline" class="hide-sm">Offline</a>
       <a href="#beta">Beta</a>
-      <a href="#faq" class="hide-sm">FAQ</a>
-      <a href="/legal/">Legal</a>
+      <a href="#faq">FAQ</a>
+      <a href="/legal/" class="hide-sm">Legal</a>
     </nav>
   </div>
 </header>
 
 <div class="hero">
-  <div class="wrap">
+  <div class="wrap hero-grid">
+    <div>
     <div class="badge">Currently in beta</div>
-    <h1>The fitness tracker that works <em>without signal</em>.</h1>
-    <p class="lead">Log a workout in a basement gym. Check your progress on a plane. SynaptoFit saves your log on your phone first, so you can keep training without signal. You need the internet to create an account, sync, search for foods and look up barcodes.</p>
-    <p class="sub">Workouts, nutrition, body composition and water, in one app. No ads, no tracking, no selling your data.</p>
+    <h1>Track your training and food, <em>with or without signal</em>.</h1>
+    <p class="lead">Workouts, food, body weight and water in one app. The core is free, with no ads.</p>
+    <p class="sub">Basement gym? No problem. What you log is saved on your phone first and syncs when you're back online.</p>
     <div class="cta">
       <a class="btn btn-primary" href="#beta">Join the beta</a>
       <a class="btn btn-ghost" href="#features">See what it does</a>
     </div>
+    </div>
+    <div class="shot"><img src="/shots/dashboard.webp" alt="SynaptoFit's dashboard: streak, water, calories and body weight" width="640" height="1241"></div>
   </div>
 </div>
 
-<section id="offline">
-  <div class="wrap pillar">
-    <div>
-      <h2>Built offline-first, not offline-tolerant</h2>
-      <p class="section-intro" style="margin-bottom:0">Lose signal, keep training. SynaptoFit stores everything in a database on your phone and treats the server as a backup, not a dependency.</p>
-      <ul>
-        <li>What you log is saved on your phone first</li>
-        <li>Your graphs and totals are calculated on the device</li>
-        <li>Changes sync in the background when signal returns</li>
-        <li>No signal? Your changes wait on your phone until you're back online</li>
-      </ul>
+<section id="look">
+  <div class="wrap">
+    <h2>See it in action</h2>
+    <p class="section-intro">Real screens from the beta.</p>
+    <div class="shots" tabindex="0" role="region" aria-label="App screenshots">
+      <figure class="shot"><img src="/shots/workout.webp" alt="Logging a workout in SynaptoFit: two exercises linked as a superset, with a rest timer" width="640" height="1241" loading="lazy"><figcaption>Log sets, supersets and rest</figcaption></figure>
+      <figure class="shot"><img src="/shots/food.webp" alt="SynaptoFit's food diary: calories, protein, carbs and fat for the day, with breakfast below" width="640" height="1241" loading="lazy"><figcaption>See what you've eaten today</figcaption></figure>
+      <figure class="shot"><img src="/shots/graph.webp" alt="A graph of workout volume in SynaptoFit" width="640" height="1241" loading="lazy"><figcaption>Watch your progress</figcaption></figure>
+      <figure class="shot"><img src="/shots/report.webp" alt="A weekly report in SynaptoFit: weight lifted, workouts, time, sets and reps" width="640" height="1241" loading="lazy"><figcaption>Get a report every week</figcaption></figure>
     </div>
-    <div class="panel">
-      <h3>At a glance</h3>
-      <div class="kv"><span>Exercise library</span><span>264 exercises</span></div>
-      <div class="kv"><span>Muscle tagging</span><span>22 muscle groups</span></div>
-      <div class="kv"><span>Macros tracked</span><span>All 8</span></div>
-      <div class="kv"><span>Works offline</span><span>Logging &amp; history</span></div>
-      <div class="kv"><span>Ads &amp; trackers</span><span>None</span></div>
-      <div class="kv"><span>Core features</span><span>Free</span></div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <h2>Why SynaptoFit?</h2>
+    <p class="section-intro">Six questions to ask any fitness app before you trust it with your training. Here are our answers.</p>
+    <div class="grid">
+      <div class="card"><h3>Are food and workouts in one app?</h3><p>Yes, with body weight, measurements and water too.</p></div>
+      <div class="card"><h3>Is the barcode scanner free?</h3><p>Yes. Scanning your food is part of the free core.</p></div>
+      <div class="card"><h3>Can I see all my history for free?</h3><p>Yes. Every workout you've logged, however old.</p></div>
+      <div class="card"><h3>Can I log without signal?</h3><p>Yes. It saves on your phone first and syncs later.</p></div>
+      <div class="card"><h3>Can I take my data with me?</h3><p>Yes. Export it for free, whenever you're online.</p></div>
+      <div class="card"><h3>Will I see ads?</h3><p>No. No ads, no tracking, and your data is never sold.</p></div>
     </div>
   </div>
 </section>
 
 <section id="features">
   <div class="wrap">
-    <h2>What's in it</h2>
-    <p class="section-intro">Everything below is built and running in the current beta.</p>
+    <h2>What you get</h2>
+    <p class="section-intro">All of this is in the beta now.</p>
     <div class="grid">
 
       <div class="card">
         <svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 9v6M20 9v6M7 7v10M17 7v10M7 12h10"/></svg>
         <h3>Workout logging</h3>
-        <p>264 exercises or your own. Sets, reps, weight, RPE, rest and tempo. Cardio with time, distance and heart rate. Save and reuse presets.</p>
+        <p>264 exercises or your own. Sets, reps, weight, RPE and tempo, plus supersets, timed exercises and cardio. Save your workouts as presets and reuse them.</p>
       </div>
 
       <div class="card">
@@ -260,14 +276,14 @@ footer a:hover{color:var(--gold)}
 
       <div class="card">
         <svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></svg>
-        <h3>Import &amp; export</h3>
-        <p>Coming from Strong, <a href="/switch-from-hevy.html">Hevy</a>, FitNotes or Fitbod? Bring your workouts with you, or use any spreadsheet. Exercises are matched to the library, you check the ones it isn't sure about, and any import can be undone in one tap. Export a copy of your data, with progress photos if you want them, whenever you're online: free, because it's your data.</p>
+        <h3 id="import">Import &amp; export</h3>
+        <p>Coming from Strong, <a href="/switch-from-hevy.html">Hevy</a>, FitNotes or Fitbod? Bring your workouts with you, or use a spreadsheet. You can undo an import, and export your data for free.</p>
       </div>
 
       <div class="card">
         <svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8v8M10 8v8M14 8v8M17 8v8"/></svg>
         <h3>Nutrition &amp; barcodes</h3>
-        <p>Scan a barcode or search by name. All eight macros — calories, protein, carbs, fat, fibre, sugar, salt and saturated fat. Meal sections you control.</p>
+        <p>Scan a barcode or search by name. See calories, protein, carbs, fat, fibre, sugar, salt and saturated fat. Save the meals you eat often.</p>
       </div>
 
       <div class="card">
@@ -294,33 +310,59 @@ footer a:hover{color:var(--gold)}
         <p>Set a target that's genuinely risky and the app says so — with the research behind it. It warns, it never blocks. Your body, your call.</p>
       </div>
 
+      <div class="card">
+        <svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="13" r="7"/><path d="M12 9v4l3 2M9 3h6"/></svg>
+        <h3>Rest timer &amp; plates</h3>
+        <p>A rest timer between sets, and a calculator that tells you which plates to put on each side.</p>
+      </div>
+
+      <div class="card">
+        <svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M8 16l3-2 2 1 3-3"/></svg>
+        <h3>Weekly report</h3>
+        <p>Your training, food and body in one summary every week, which you can share as a picture.</p>
+      </div>
+
+      <div class="card">
+        <svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.4-7-9.6A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.4C19 15.6 12 20 12 20z"/></svg>
+        <h3>Reminders &amp; health apps</h3>
+        <p>Reminders to log, weigh in or drink water: you choose which. Connect Apple Health or Health Connect to bring in your weight and steps.</p>
+      </div>
+
     </div>
   </div>
 </section>
 
-<section id="why">
-  <div class="wrap">
-    <h2>Why SynaptoFit?</h2>
-    <p class="section-intro">Six questions to ask any fitness app before you trust it with your training. Here are our answers.</p>
-    <div class="grid">
-      <div class="card"><h3>Are food and workouts in one app?</h3><p>Yes, with body weight, measurements and water too.</p></div>
-      <div class="card"><h3>Is the barcode scanner free?</h3><p>Yes. Scanning your food is part of the free core.</p></div>
-      <div class="card"><h3>Can I see all my history for free?</h3><p>Yes. Every workout you've logged, however old.</p></div>
-      <div class="card"><h3>Can I log without signal?</h3><p>Yes. It saves on your phone first and syncs later.</p></div>
-      <div class="card"><h3>Can I take my data with me?</h3><p>Yes. Export it for free, whenever you're online.</p></div>
-      <div class="card"><h3>Will I see ads?</h3><p>No. No ads, no tracking, and your data is never sold.</p></div>
+<section id="offline">
+  <div class="wrap pillar">
+    <div>
+      <h2>Works without signal</h2>
+      <p class="section-intro" style="margin-bottom:0">Lose signal, keep training. Your log lives on your phone, so it doesn't wait for a connection.</p>
+      <ul>
+        <li>What you log is saved on your phone first</li>
+        <li>Your graphs and totals are worked out on your phone</li>
+        <li>Changes sync when you're back online</li>
+        <li>You need the internet to create an account, sync, search for foods, look up barcodes and export</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>At a glance</h3>
+      <div class="kv"><span>Exercise library</span><span>264 exercises</span></div>
+      <div class="kv"><span>Muscles covered</span><span>22 muscle groups</span></div>
+      <div class="kv"><span>Food tracked</span><span>Calories + 7 nutrients</span></div>
+      <div class="kv"><span>Works offline</span><span>Logging &amp; history</span></div>
+      <div class="kv"><span>Ads &amp; trackers</span><span>None</span></div>
+      <div class="kv"><span>Core features</span><span>Free</span></div>
     </div>
   </div>
 </section>
 
-<section>
+<section id="free">
   <div class="wrap">
     <div class="promise">
       <h2>The free core promise</h2>
-      <p>Logging your workouts, food, body and water is <strong>free</strong>, and it isn't crippled — no capped entries, no locked history, no watching an advert to save a set. And you can export your data.</p>
-      <p><strong>Your data is yours — and that's the law.</strong> UK data protection law already gives you the right to a free copy of everything you've logged, in a format other apps can read. We don't put our export button behind a paywall, and we don't make you wait up to a month like some other apps. Ours is free and built into the app.</p>
-      <p>Optional paid features may arrive later for people who want automated goal-setting or deeper analysis. The core stays free.</p>
-      <p>No ads. No tracking. Your data is never sold. <a href="/legal/privacy.html">Read the privacy policy</a> — it's written to be read, not to be skipped.</p>
+      <p>Logging your workouts, food, body and water is <strong>free</strong>, and it stays free. No capped entries, no locked history and no adverts.</p>
+      <p>Your data is yours. Export it whenever you like, and we never sell it. <a href="/legal/privacy.html">Read the privacy policy</a>: it's written to be read, not skipped.</p>
+      <p>Optional paid extras may come later, such as targets that adjust themselves.</p>
     </div>
   </div>
 </section>
@@ -328,7 +370,7 @@ footer a:hover{color:var(--gold)}
 <section id="beta">
   <div class="wrap">
     <h2>Join the beta</h2>
-    <p class="section-intro">SynaptoFit is in beta on iPhone and Android. Testers get it free, and their feedback helps shape what gets built next. You need to be <strong>18 or older</strong> to join. Already testing? You don't need to join again.</p>
+    <p class="section-intro">SynaptoFit is in beta on iPhone and Android. Your feedback helps shape what gets built next. You need to be <strong>18 or older</strong> to join. Already testing? You don't need to join again.</p>
     <div class="beta-grid">
 
       <div class="beta-card">
@@ -348,27 +390,18 @@ footer a:hover{color:var(--gold)}
       <div class="beta-card">
         <h3>Android</h3>
         <p class="where">Through Google Play · <strong>138 countries</strong>, including the UK · not yet the EU, EEA, Switzerland or USA</p>
-        <div class="need">
-          <p><strong>You'll need:</strong></p>
-          <ul>
-            <li>An Android phone running <strong>Android 8.0 or newer</strong>.</li>
-            <li>A <strong>Google account signed in to the Play Store</strong> on that phone.</li>
-            <li>Your Google Play country set to <strong>one of the countries listed below</strong> (the UK, Canada, Australia, New Zealand, India, South Africa and 132 more).</li>
-          </ul>
-        </div>
-        <p class="warn"><strong>Use the same Google account for every step.</strong> The account you join the group with <strong>must be the same one</strong> that's signed in to Google Play on your phone. If they're different, Google Play won't let you install the app.</p>
+        <p class="warn"><strong>Use the same Google account for every step:</strong> the one signed in to the Play Store on your phone. You'll need Android 8.0 or newer.</p>
         <ol>
-          <li><strong>Check your Play Store account.</strong> On your phone, open the Play Store and tap your profile picture (top right). The email shown there is the account to use.</li>
-          <li><strong>Join the beta group</strong> with that account: tap the button below, then <strong>Join group</strong>. You don't need to post anything, and other members can't see your email address.</li>
-          <li><strong>Open the test link</strong> with the same account and tap <strong>Become a tester</strong>.</li>
-          <li>On that page, tap <strong>download it on Google Play</strong> (or search for SynaptoFit in the Play Store) and install it.</li>
-          <li>Open SynaptoFit and create your account.</li>
+          <li><strong>Check your account.</strong> Open the Play Store and tap your profile picture. That email is the account to use.</li>
+          <li><strong>Join the beta group</strong> with that account. Other members can't see your email address.</li>
+          <li><strong>Open the test link</strong> and tap <strong>Become a tester</strong>.</li>
+          <li>Tap <strong>download it on Google Play</strong>, install it and create your account.</li>
         </ol>
         <div class="btns">
           <a class="btn btn-primary" href="https://groups.google.com/g/synaptofit-beta" target="_blank" rel="noopener">1. Join the beta group</a>
           <a class="btn btn-ghost" href="https://play.google.com/apps/testing/com.synaptofit.app" target="_blank" rel="noopener">2. Open the test link</a>
         </div>
-        <p class="note">If the test link says you can't join yet, wait a few minutes after joining the group and try again — Google can take a little while to catch up. On a computer? Steps 2 and 3 work in a browser too, as long as you're signed in with the same Google account; then install on your phone.</p>
+        <p class="note">Test link not working yet? Wait a few minutes after joining the group, then try again. More help is below.</p>
       </div>
 
     </div>
@@ -382,6 +415,8 @@ footer a:hover{color:var(--gold)}
         <dd>Wait a few minutes after joining the group, then reload the test link.</dd>
         <dt>"This item isn't available in your country"</dt>
         <dd>The Android beta isn't available in your Google Play country yet (see the list below; the EU, EEA, Switzerland and the USA aren't included for now). Google goes by your Google Play country, not where you are: Play Store → profile picture → Settings → General → Account and device preferences → Country and profiles. On iPhone, use TestFlight instead.</dd>
+        <dt>Joining from a computer</dt>
+        <dd>You can join the group and open the test link in a browser, as long as you're signed in with the same Google account. Then install the app on your phone.</dd>
         <dt>"Your device isn't compatible with this version"</dt>
         <dd>SynaptoFit needs Android 8.0 or newer.</dd>
         <dt>Updates</dt>
@@ -469,7 +504,7 @@ footer a:hover{color:var(--gold)}
     <div class="foot-grid">
       <div>
         <p class="foot-h">SynaptoFit</p>
-        <p>Offline-first fitness tracking.</p>
+        <p>Training and food, with or without signal.</p>
         <p>Built in the UK.</p>
       </div>
       <div class="foot-links">
